@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+::selection {
+    color: black;
+    background-color: #f5efef;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background-color: black;
+    background-image: url("img-1.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #f5efef;
+}
+
+body::before {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.411);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+nav {
+    position: relative;
+    top: 670px;
+}
+
+.slides {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.content {
+    width: 500px;
+    position: absolute;
+    top: 200px;
+    left: 200px;
+}
+
+
+
+.topic {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    transition: opacity 0.4s ease;
+}
+
+p {
+    font-size: 20px;
+    font-weight: 250;
+}
+
+.para-one {
+    margin-bottom: 5px;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+.para-two {
+margin-bottom: 25px;
+transition: opacity 0.4s ease;
+}
+
+.learn-more {
+    width: 200px;
+    height: 40px;
+    font-size: 18px;
+    color: #f5efef;
+    background-color: black;
+    border: 1px solid #f5efef;
+    border-radius: 2px;
+}
+
+.learn-more:hover {
+    color: black;
+    background-color: #f5efef;
+    cursor: pointer;
+}
+
+.slide-left {
+    width: 50px;
+    height: 50px;
+    transform: rotateZ(90deg);
+    border: none;
+    border-radius: 3px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    background-color: rgba(53, 51, 51, 0.726);
+    position: absolute;
+    top: 50%;
+    left: -30%;
+    cursor: pointer;
+}
+
+.slide-right {
+    width: 50px;
+    height: 50px;
+    transform: rotateZ(-90deg);
+    border: none;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    background-color: rgba(53, 51, 51, 0.726);
+    position: absolute;
+    top: 50%;
+    left: 1150px;
+    cursor: pointer;
+}
+
+.slideline {
+    position: relative;
+    width: 1350px;
+    height: 0;
+    border: 1px solid #f5efef85;
+    margin: 10px auto;
+}
+
+.chosen-slide {
+    position: absolute;
+    bottom: 0.5px;
+    width: 250px;
+    height: 1px;
+    border: 1px solid #f5efef;
+    background-color: #f5efef;
+    transition: transform 0.3s ease;
+}
+
+.button-appear {
+    animation-name: button-appear;
+    animation-duration: 0.4s;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+}
+
+@keyframes button-appear {
+    0% {
+        width: 0;
+    }
+    25% {
+        width: 50px;
+    }
+    50% {
+        width: 100px;
+    }
+    75% {
+        width: 150px;
+    }
+    100% {
+        width: 200px;
+    }
+} 
